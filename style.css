@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    user-select: none;
+    outline: none;
+}
+body{
+padding:0;
+margin:0;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color:rgb(96, 96, 96);
+}
+.culculator-container{
+background-image: linear-gradient(135deg, rgb(138, 138, 138) 0%, rgb(94, 94, 94) 100%);
+    color:white;
+    font-size:30px;
+    padding:10px;
+    display:inline-block;
+    border-radius:10px;
+    width:330px ;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,70px);
+    grid-template-rows:repeat(5,70px);
+    gap:10px;
+    width: fit-content;
+}
+button{
+    font-size:30px;
+    border:none;
+    border-radius:10px;
+    background-color:rgba(255, 255, 255, 0.226);
+    color:black;
+    cursor:pointer;
+    transition:0.2s;
+}
+button:hover{
+    background-color:rgba(211, 211, 211, 0.733);
+}
+
+input:nth-child(1){
+    width:100%;
+    height:50px;
+    font-size:30px;
+    text-align:right;
+    border:none;
+    border-radius:10px 10px 0 0 ;
+    padding-right:10px;
+    color:black ;
+        background-color:rgba(255, 255, 255, 0.226);
+    letter-spacing: 2px;
+}
+input:nth-child(2){
+    width:100%;
+    height:50px;
+    font-size:30px;
+    text-align:right;
+    border:none;
+    border-radius:0px 0px 10px 10px ;
+        background-color:rgba(255, 255, 255, 0.226);
+    padding-right:10px;
+    color:black ;
+    letter-spacing: 2px;
+}
+.move-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    & button{
+        margin: 10px;
+        width: 100px;
+    }
+}
+.move{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    & button{
+        margin: 5px;
+        padding: 15px 10px;
+    }
+}

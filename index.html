@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+    <div class="culculator-container">
+        <input type="text" id="screen" class="culculator-screen" >
+        <input type="text" id="resultScreen" class="culculator-screen" disabled>
+        <div class="move-button">
+            <button onclick="move('left')"><</button>
+            <button onclick="move('right')">></button>
+        </div>
+        <div class="buttons">
+            <button class="btn" onclick="cleaner()">C</button>
+            <button class="btn" onclick="backSpace()"><i class="fa-solid fa-delete-left"></i></button>
+            <button class="btn" onclick="showNumber('%')">%</button>
+            <button class="btn" onclick="showNumber('÷')">÷</button>
+            <button class="btn" onclick="showNumber('7')">7</button>
+            <button class="btn" onclick="showNumber('8')">8</button>
+            <button class="btn" onclick="showNumber('9')">9</button>
+            <button class="btn" onclick="showNumber('X')">X</button>
+            <button class="btn" onclick="showNumber('4')">4</button>
+            <button class="btn" onclick="showNumber('5')">5</button>
+            <button class="btn" onclick="showNumber('6')">6</button>
+            <button class="btn" onclick="showNumber('-')">-</button>
+            <button class="btn" onclick="showNumber('1')">1</button>
+            <button class="btn" onclick="showNumber('2')">2</button>
+            <button class="btn" onclick="showNumber('3')">3</button>
+            <button class="btn" onclick="showNumber('+')">+</button>
+            <div class="btn move">            
+                <button  onclick="showNumber('(')">(</button>
+                <button  onclick="showNumber(')')">)</button>
+            </div>
+
+            <button class="btn" onclick="showNumber('0')">0</button>
+            <button class="btn" onclick="showNumber('.')">.</button>
+            <button class="btn equal-sign" onclick="showNumber('=')">=</button>
+        </div>
+    </div>
+    <script src="scripts/events.js"></script>
+    <script src="scripts/culc.js"></script>
+</body>
+</html>
